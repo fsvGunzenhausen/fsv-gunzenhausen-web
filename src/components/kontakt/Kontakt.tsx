@@ -23,7 +23,8 @@ function Kontakt() {
             <p className='fw-light'>Der Verein wird nach § 26 Abs. II BGB vertreten durch den Vorstand:<br/>
             1. Vorsitzender: Lukas Hasselbacher<br/>
             2. Vorsitzender: Michel Roeder<br/>
-            Kassier: Uwe Müller de Vries</p>
+            Kassier: Uwe Müller de Vries<br/>
+            Schriftführer: Andreas Ficker</p>
             <br/>
             <h3 className="text-black-50">Gutscheinverkauf</h3>
             <p className='fw-light'>Details auf unserer Seite für <a href={ROUTES.GUTSCHEINE}>Rundflüge</a></p>
